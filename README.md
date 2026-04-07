@@ -1,3 +1,65 @@
 # HFTS https://hfts.app
 
 ### Demo strategies page https://hfts.app/demo
+
+### List
+- Simple MA cross
+- Bollinger Band Mean Reversion
+- RSI Momentum
+- VWAP Reversion
+- Donchian Breakout
+- ALMA Cross
+- DEMA Cross (Double EMA)
+- HMA Cross (Hull Moving Average)
+- KAMA Cross (Kaufman Adaptive Moving Average)
+- McGinley Dynamic Cross
+- SMMA Cross (Smoothed Moving Average)
+- T3 Cross (Tillson T3)
+- TEMA Cross (Triple EMA)
+- WMA Cross (Weighted Moving Average)
+- ZLEMA Cross (Zero-Lag EMA)
+- MACD Signal Cross
+- TRIX Zero-Line Cross (Triple EMA Rate of Change)
+- Coppock Curve Zero-Line Cross
+- KST Signal Cross (Know Sure Thing)
+- TSI Zero-Line Cross (True Strength Index)
+- STC Overbought/Oversold (Schaff Trend Cycle)
+- ROC Zero-Line Cross (Rate of Change)
+- DPO Zero-Line Cross (Detrended Price Oscillator)
+- StdDev Volatility Breakout
+- StochRSI K/D Cross
+- MeanDev Band Breakout (Mean Deviation)
+- ATR Trailing Stop (Average True Range)
+- NATR Volatility Filter (Normalized ATR)
+- CHOP + EMA (Choppiness Index)
+- Keltner Channels Mean Reversion
+- Donchian Channel Breakout (talipp)
+- Mass Index Reversal Bulge
+- ADX DI Cross (Average Directional Index)
+- SuperTrend Trend Following
+- Aroon Cross
+- Parabolic SAR Trend Follow
+- Chande Kroll Stop
+- Ichimoku Cloud Trend
+- VTX Cross (Vortex Indicator)
+- CCI Overbought/Oversold (Commodity Channel Index)
+- AO Zero-Line Cross (Awesome Oscillator)
+- BOP Zero-Line Cross (Balance of Power)
+- Stochastic K/D Cross
+- Williams %R Overbought/Oversold
+- Ultimate Oscillator Overbought/Oversold
+- IBS Mean Reversion (Internal Bar Strength)
+- SFX Trend (Stochastic Full Cross / ATR vs StdDev)
+- TTM Squeeze Momentum
+- VWAP Reversion (talipp VWAP)
+- VWMA Cross (Volume-Weighted Moving Average)
+- OBV Momentum (On-Balance Volume)
+- SOBV Momentum (Smoothed On-Balance Volume)
+- Chaikin Oscillator Zero-Line Cross
+- Force Index Zero-Line Cross
+- EMV Zero-Line Cross (Ease of Movement)
+- KVO Signal Cross (Klinger Volume Oscillator)
+- AccuDist Trend (Accumulation/Distribution)
+- ZigZag Pivot Support/Resistance
+- PivotsHL Support/Resistance Breakout
+- Fibonacci Retracement Levels
